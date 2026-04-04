@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 id="welcome"></h2>
+<button onclick="logout()">Logout</button>
+
+<h1>📚 Library Management System</h1>
+
+<!-- COUNTS -->
+<div>
+    <h3>Available: <span id="availableCount"></span></h3>
+    <h3>Issued: <span id="issuedCount"></span></h3>
+</div>
+
+<!-- ADD BOOK FORM -->
+<h2>Add New Book</h2>
+<input type="text" id="bookName" placeholder="Book Name">
+<input type="text" id="authorName" placeholder="Author">
+<button onclick="addBook()">Add Book</button>
+
+<br><br>
+
+<input type="text" id="search" placeholder="Search books..." onkeyup="searchBook()">
+
+<table>
+    <thead>
+        <tr>
+            <th>Book</th>
+            <th>Author</th>
+            <th>Status</th>
+            <th>Due Date</th>
+            <th>Fine (₹)</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="bookList"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
